@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Team directory</h1>
+
+    <form id="form" novalidate>
+      <h2 id="formTitle">Add a member</h2>
+      <label>Name <input id="name" autocomplete="off"></label>
+      <label>Email <input id="email" type="email" autocomplete="off"></label>
+      <label>Role
+        <select id="role">
+          <option value="">Choose a role</option>
+          <option>Developer</option>
+          <option>Designer</option>
+          <option>Analyst</option>
+        </select>
+      </label>
+      <div class="actions">
+        <button id="save">Add member</button>
+        <button type="button" id="cancel" class="plain" hidden>Cancel</button>
+      </div>
+    </form>
+
+    <p id="message" role="status"></p>
+
+    <section>
+      <h2>Members</h2>
+      <ul id="list"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

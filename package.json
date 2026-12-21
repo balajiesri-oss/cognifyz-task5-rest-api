@@ -1,0 +1,8 @@
+{
+  "name": "task5-rest-api",
+  "version": "1.0.0",
+  "description": "Cognifyz Task 5: REST API with CRUD and a front-end client",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}

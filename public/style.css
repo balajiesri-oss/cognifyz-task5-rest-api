@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eef2f6; color: #14213d; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 640px; margin: auto; padding: 32px 16px; }
+h1 { font-size: 2rem; margin: 0 0 24px; }
+h2 { font-size: 1.1rem; margin: 0; }
+form { display: grid; gap: 12px; background: #fff; padding: 20px; border-top: 4px solid #1d5fa7; }
+label { display: grid; gap: 4px; }
+input, select, button { font: inherit; padding: 9px 12px; border: 1px solid #a9b6c6; border-radius: 4px; }
+button { background: #1d5fa7; border-color: #1d5fa7; color: #fff; cursor: pointer; }
+button.plain { background: #fff; color: #1d5fa7; }
+button.danger { background: #fff; color: #b3261e; border-color: #b3261e; }
+:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
+.actions { display: flex; gap: 8px; }
+[hidden] { display: none; }
+#message { min-height: 1.5em; font-weight: 600; }
+#message.error { color: #b3261e; }
+ul { list-style: none; padding: 0; background: #fff; }
+li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 14px 16px; border-bottom: 1px solid #dde4ec; }
+li span { display: block; color: #52627a; overflow-wrap: anywhere; }
